@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "name": "Aurora Sleeper",
+      "from": "Porto Alto",
+      "to": "Vale Claro",
+      "depart": "21:40",
+      "arrive": "07:15",
+      "berth": "sleeper",
+      "price": 89,
+      "borderStops": 1,
+      "wakeUps": 1
+    },
+    {
+      "name": "Moon Couchette",
+      "from": "Porto Alto",
+      "to": "Serra Azul",
+      "depart": "22:05",
+      "arrive": "06:40",
+      "berth": "couchette",
+      "price": 54,
+      "borderStops": 0,
+      "wakeUps": 0
+    },
+    {
+      "name": "Budget Night Seat",
+      "from": "Rio Novo",
+      "to": "Serra Azul",
+      "depart": "23:15",
+      "arrive": "07:50",
+      "berth": "seat",
+      "price": 29,
+      "borderStops": 0,
+      "wakeUps": 1
+    }
+  ]
+}
